@@ -164,6 +164,12 @@ li {
     margin-right: 1rem !important;
   }
 
+  .hero, #services, #contact{
+    background-attachment: scroll;
+  }
+  
+
+
   .burger_wrap {
     display: flex;
   }
