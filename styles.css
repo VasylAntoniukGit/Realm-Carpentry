@@ -119,10 +119,10 @@ nav ul li a:hover {
 
 /* Service Section */
 #services {
-  background-image: url("img/service-bg.jpg"); /* Use the path to your image */
+  background-image: url("img/service-bg.jpg");
   background-size: cover;
-  background-position: center; /* Centers the image */
-  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-position: center;
+  background-repeat: no-repeat;
   background-attachment: fixed;
 }
 .service-flex {
@@ -163,15 +163,19 @@ li {
     display: flex;
     margin-right: 1rem !important;
   }
-
-  .hero, #contact{
+  .hero {
+    background-size: contain;
     background-attachment: scroll;
-    background-size: contain; /* Change to scroll for mobile compatibility */
   }
 
-  #services{
+  #services {
     background-image: url("img/service-bg-phone.jpg");
-    background-image: cover;
+    background-size: contain;
+    background-attachment: scroll;
+  }
+
+  #contact {
+    background-size: contain;
     background-attachment: scroll;
   }
   
@@ -258,8 +262,8 @@ li {
   background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)),
     url("img/hero_bg.jpg");
   background-size: cover;
-  background-position: center; /* Centers the image */
-  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-position: center;
+  background-repeat: no-repeat;
   background-attachment: fixed;
   height: 100%;
   width: 100%;
@@ -393,17 +397,16 @@ h2 {
   cursor: pointer;
   color: white !important;
 }
-#contact{
+#contact {
   display: flex;
   flex-direction: column;
-  background-image: url("img/contact-bg.jpg"); /* Use the path to your image */
-  background-size: cover; /* Ensures the image covers the entire section */
-  background-position: center; /* Centers the image */
-  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-image: url("img/contact-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   background-attachment: fixed;
-  
-  
 }
+
 .contact-info {
   backdrop-filter: blur(4px) saturate(200%);
   -webkit-backdrop-filter: blur(4px) saturate(200%);
