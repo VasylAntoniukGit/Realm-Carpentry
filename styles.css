@@ -164,19 +164,20 @@ li {
     margin-right: 1rem !important;
   }
   .hero {
-    background-size: contain;
-    background-attachment: scroll;
+    background-image: url("img/hero-bg.png") !important;
+    background-size: cover !important;
+    background-attachment: scroll !important;
   }
 
   #services {
     background-image: url("img/service-bg-phone.jpg");
-    background-size: contain;
-    background-attachment: scroll;
+    background-size: cover !important;
+    background-attachment: scroll !important;
   }
 
   #contact {
-    background-size: contain;
-    background-attachment: scroll;
+    background-size: contain !important;
+    background-attachment: scroll !important;
   }
   
 
