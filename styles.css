@@ -120,7 +120,7 @@ nav ul li a:hover {
 /* Service Section */
 #services {
   background-image: url("img/service-bg.jpg"); /* Use the path to your image */
-  background-size: cover; /* Ensures the image covers the entire section */
+  background-size: cover;
   background-position: center; /* Centers the image */
   background-repeat: no-repeat; /* Prevents the image from repeating */
   background-attachment: fixed;
@@ -164,7 +164,14 @@ li {
     margin-right: 1rem !important;
   }
 
-  .hero, #services, #contact{
+  .hero, #contact{
+    background-attachment: scroll;
+    background-size: contain; /* Change to scroll for mobile compatibility */
+  }
+
+  #services{
+    background-image: url("img/service-bg-phone.jpg");
+    background-image: cover;
     background-attachment: scroll;
   }
   
@@ -394,6 +401,7 @@ h2 {
   background-position: center; /* Centers the image */
   background-repeat: no-repeat; /* Prevents the image from repeating */
   background-attachment: fixed;
+  
   
 }
 .contact-info {
