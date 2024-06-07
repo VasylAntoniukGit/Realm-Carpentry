@@ -176,7 +176,8 @@ li {
   }
 
   #contact {
-    background-size: contain !important;
+    background-image: url("img/contact-bg.jpg") !important;
+    background-size: cover !important;
     background-attachment: scroll !important;
   }
   
