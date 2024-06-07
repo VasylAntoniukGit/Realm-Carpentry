@@ -164,18 +164,18 @@ li {
     margin-right: 1rem !important;
   }
   .hero {
-    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
-    url("img/hero_bg.jpg") !important;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+      url("img/hero_bg.jpg") !important;
     background-position: center !important;
-    background-repeat: no-repeat !important;
+    background-repeat: repeat !important;
     /* background-image: url("img/hero-bg.png") !important; */
     background-size: cover !important;
     background-attachment: scroll !important;
   }
 
   #services {
-    background-image: url("img/service-bg-phone.jpg");
-    background-size: cover !important;
+    background-image: none;
+    background-color: #fff;
     background-attachment: scroll !important;
   }
 
@@ -184,8 +184,6 @@ li {
     background-size: cover !important;
     background-attachment: scroll !important;
   }
-  
-
 
   .burger_wrap {
     display: flex;
@@ -252,7 +250,7 @@ li {
   .carousel {
     width: 100%;
   }
-  .contact-info{
+  .contact-info {
     width: 100% !important;
   }
   .contact-info p {
