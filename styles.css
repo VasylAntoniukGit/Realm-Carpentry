@@ -164,7 +164,11 @@ li {
     margin-right: 1rem !important;
   }
   .hero {
-    background-image: url("img/hero-bg.png") !important;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+    url("img/hero_bg.jpg") !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    /* background-image: url("img/hero-bg.png") !important; */
     background-size: cover !important;
     background-attachment: scroll !important;
   }
