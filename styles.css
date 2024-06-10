@@ -125,6 +125,16 @@ nav ul li a:hover {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
+#services h2{
+  display: inline-block;
+  backdrop-filter: blur(4px) saturate(200%);
+  -webkit-backdrop-filter: blur(4px) saturate(200%);
+  background-color: rgba(255, 255, 255, 0.49);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  padding: 1rem;
+
+}
 .service-flex {
   display: flex;
   flex-wrap: wrap;
@@ -409,6 +419,16 @@ h2 {
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
+}
+
+#contact h2{
+  backdrop-filter: blur(4px) saturate(200%);
+  -webkit-backdrop-filter: blur(4px) saturate(200%);
+  background-color: rgba(255, 255, 255, 0.49);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  padding: 1rem;
+
 }
 
 .contact-info {
