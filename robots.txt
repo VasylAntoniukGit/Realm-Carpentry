@@ -3,10 +3,4 @@ Disallow: /private/
 Disallow: /tmp/
 Disallow: /test/
 
-User-agent: Googlebot
-Disallow: /nogooglebot/
-
-User-agent: Bingbot
-Disallow: /nobingbot/
-
 Sitemap: https://www.realmcarpentry.co.uk/sitemap.xml
