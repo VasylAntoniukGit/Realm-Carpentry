@@ -1,12 +1,9 @@
-/* Basic reset */
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   scroll-behavior: smooth;
 }
-
 :root {
   --primary-color: #34495e;
   --secondary-color: #e67e22;
@@ -15,21 +12,16 @@
   --font-primary: "Merriweather", serif;
   --font-secondary: "Open Sans", sans-serif;
 }
-
-/* Typography */
 body {
   font-family: var(--font-primary);
   font-weight: 400 !important;
   line-height: 1.6 !important;
   color: var(--text-color);
 }
-
 .open-sans {
   font-family: var(--font-secondary);
   font-weight: 600 !important;
 }
-
-/* Sticky Navigation */
 nav {
   backdrop-filter: blur(6px) saturate(200%);
   -webkit-backdrop-filter: blur(6px) saturate(200%);
@@ -41,17 +33,14 @@ nav {
   top: 0;
   z-index: 1000;
 }
-
 .nav-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-
 .burger_wrap {
   display: none;
 }
-
 .nav-toggle {
   display: none;
   flex-direction: column;
@@ -59,48 +48,39 @@ nav {
   width: 30px;
   cursor: pointer;
 }
-
 .nav-toggle .bar {
   height: 3px;
   width: 100%;
   background-color: #fff;
   border-radius: 10px;
 }
-
 nav ul {
   list-style: none;
   display: flex;
   justify-content: center;
 }
-
 nav ul li {
   margin: 0 1rem;
 }
-
 nav ul li a {
   color: #000 !important;
   text-decoration: none !important;
   padding: 0.5rem 1rem !important;
   transition: background 0.3s ease;
 }
-
 nav ul li a:hover {
   background: var(--primary-color);
   border-radius: 5px;
   color: #fff !important;
 }
-
-/* About Section */
 #about {
   display: flex;
   flex-wrap: wrap;
   text-align: left;
 }
-
 #about div {
   flex: 1;
 }
-
 #about img {
   margin: 0.5rem;
   width: 50%;
@@ -110,7 +90,6 @@ nav ul li a:hover {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease;
 }
-
 .img-center {
   display: flex;
   justify-content: center;
@@ -121,8 +100,6 @@ nav ul li a:hover {
   max-width: 600px;
   height: auto;
 }
-
-/* Service Section */
 #services {
   background-image: url("img/service-bg.webp");
   background-size: cover;
@@ -144,7 +121,6 @@ nav ul li a:hover {
   flex-wrap: wrap;
   justify-content: space-around;
 }
-
 .service {
   backdrop-filter: blur(4px) saturate(200%);
   -webkit-backdrop-filter: blur(4px) saturate(200%);
@@ -156,7 +132,6 @@ nav ul li a:hover {
   border-radius: 10px;
   width: 450px;
 }
-
 .service p,
 li {
   text-align: left;
@@ -189,37 +164,30 @@ li {
   .hero h1 {
     font-size: 2.5rem;
   }
-
   .hero p {
     font-size: 1rem;
   }
-
   .cta-button {
     font-size: 0.875rem;
     padding: 0.5rem 1rem;
   }
-
   #services {
     background-image: none;
     background-color: #fff;
     background-attachment: scroll !important;
   }
-
   #contact {
     background-image: url("img/contact-bg.webp") !important;
     background-size: cover !important;
     background-attachment: scroll !important;
   }
-
   .burger_wrap {
     display: flex;
   }
-
   .logo img {
     width: 125px !important;
     height: 65px !important;
   }
-
   .nav-links {
     backdrop-filter: blur(6px) saturate(200%);
     -webkit-backdrop-filter: blur(6px) saturate(200%);
@@ -231,40 +199,32 @@ li {
     top: 65px; /* Adjust based on nav height */
     left: 0;
   }
-
   .nav-links.active {
     display: flex;
   }
-
   .nav-links li {
     text-align: center;
     margin: 1rem 0 !important;
   }
-
   .nav-links li a {
     display: block;
     padding: 1rem !important;
   }
-
   .hero img {
     width: 75% !important;
     height: auto;
   }
-
   #about {
     display: block;
   }
-
   #about img {
     margin-top: 2rem !important;
     width: 75% !important;
     height: auto;
   }
-
   .service-flex {
     flex-direction: column;
   }
-
   .service {
     width: 100% !important;
     background-color: rgba(52, 73, 94, 1);
@@ -284,11 +244,9 @@ li {
     font-size: 1rem;
   }
 }
-
 #home {
   padding: 0 !important;
 }
-
 .hero {
   background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)),
     url("img/hero_bg.webp") no-repeat center center / cover;
@@ -302,17 +260,14 @@ li {
   text-align: center;
   padding: 2rem 1rem;
 }
-
 .hero h1 {
   font-size: 3rem;
   margin-bottom: 1rem;
 }
-
 .hero p {
   font-size: 1.25rem;
   margin-bottom: 4rem;
 }
-
 .cta-button {
   display: inline-block;
   padding: 0.75rem 1.5rem !important;
@@ -322,35 +277,29 @@ li {
   border-radius: 5px;
   transition: background 0.3s ease;
 }
-
 .cta-button:hover {
   background: var(--secondary-color);
 }
-
 section {
   padding: 4rem 2rem !important;
   text-align: center;
 }
-
 h2 {
   margin-bottom: 2rem !important;
   font-size: 2.5rem;
   color: var(--primary-color);
 }
-
 .service,
 .testimonial,
 .faq-item {
   margin-bottom: 2rem;
 }
-
 /* Gallery */
 .gallery {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
 }
-
 .preview-img {
   margin: 0.5rem !important;
   width: 300px;
@@ -361,16 +310,13 @@ h2 {
   transition: transform 0.3s ease;
   cursor: pointer;
 }
-
 .preview-img:hover {
   transform: scale(1.05);
 }
-
 .img-container {
   position: relative;
   display: inline-block;
 }
-
 .img-container::after {
   content: "";
   position: absolute;
@@ -386,11 +332,9 @@ h2 {
   background-color: rgba(0, 0, 0, 0.4);
   pointer-events: none;
 }
-
 .img-container:hover::after {
   transform: scale(1.05);
 }
-
 .overlay-text {
   position: absolute;
   top: 50%;
@@ -403,7 +347,6 @@ h2 {
   cursor: pointer;
   pointer-events: none;
 }
-
 .carousel-container {
   display: none;
   position: fixed;
@@ -418,7 +361,6 @@ h2 {
   transform: none;
   cursor: default;
 }
-
 .close-button {
   position: absolute;
   display: flex;
@@ -437,7 +379,6 @@ h2 {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
-
 #contact h2 {
   backdrop-filter: blur(4px) saturate(200%);
   -webkit-backdrop-filter: blur(4px) saturate(200%);
@@ -446,7 +387,6 @@ h2 {
   border: 1px solid rgba(255, 255, 255, 0.9);
   padding: 1rem;
 }
-
 .contact-info {
   backdrop-filter: blur(4px) saturate(200%);
   -webkit-backdrop-filter: blur(4px) saturate(200%);
@@ -462,7 +402,6 @@ h2 {
   align-items: center;
   font-size: 1.3rem;
 }
-
 .contact-info a {
   text-decoration: none;
   color: var(--background-color);
@@ -470,7 +409,6 @@ h2 {
 .contact-info p i {
   margin-right: 10px;
 }
-
 footer {
   background: #2c3e50;
   color: #fff !important;
@@ -480,27 +418,22 @@ footer {
   width: 100%;
   padding-bottom: 0;
 }
-
 footer ul {
   list-style: none;
   display: flex;
   justify-content: center;
 }
-
 footer ul li {
   margin: 0 1rem !important;
 }
-
 footer ul li a {
   color: #fff !important;
   text-decoration: none !important;
   transition: color 0.3s ease;
 }
-
 footer ul li a:hover {
   color: var(--secondary-color) !important;
 }
-
 .overlay {
   display: flex !important;
 }
