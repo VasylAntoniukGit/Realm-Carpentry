@@ -176,6 +176,7 @@ li {
     background-color: #fff;
     background-attachment: scroll !important;
   }
+
   #contact {
     background-image: url("img/contact-bg.webp") !important;
     background-size: cover !important;
@@ -225,9 +226,47 @@ li {
   .service-flex {
     flex-direction: column;
   }
+  .service-flex div:nth-child(1){
+    background:
+    url("img/mobile/service_1_bg.webp");
+  }
+  .service-flex div:nth-child(2){
+    background:
+    url("img/mobile/service_2_bg.webp");
+  }
+  .service-flex div:nth-child(3){
+    background:
+    url("img/mobile/service_3_bg.webp");
+  }
+  .service-flex div:nth-child(4){
+    background:
+    url("img/mobile/service_4_bg.webp");
+  }
+  .service-flex div:nth-child(5){
+    background:
+    url("img/mobile/service_5_bg.webp");
+  }
+  .service-flex div:nth-child(6){
+    background:
+    url("img/mobile/service_6_bg.webp");
+  }
   .service {
     width: 100% !important;
-    background-color: rgba(52, 73, 94, 1);
+    background-position: center !important;
+    background-size: cover !important; 
+    position: relative;
+  }
+  .service  h3, .service li, .service p{
+    backdrop-filter: blur(4px) saturate(200%);
+    -webkit-backdrop-filter: blur(4px) saturate(200%);
+    background-color: rgba(52, 73, 94, 0.49);
+    border-radius: 12px;
+    border: 1px;
+    border-radius: 10px;
+    padding: 1rem;
+  }
+  .service ul{
+    list-style: none;
   }
   .portfolio-image {
     margin: 0;
